@@ -14,6 +14,7 @@ const userSchema = new mongoose.Schema({
 userSchema.set('toJSON', {
   transform: (document, returnedObject) => {
     delete returnedObject.hashedPassword;
+    // ^removes the password after sigining in or up
   }
 });
 
